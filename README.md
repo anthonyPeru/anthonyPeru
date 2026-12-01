@@ -37,13 +37,6 @@
 | [trabajo-wed](https://github.com/anthonyPeru/trabajo-wed) | Proyecto web en TypeScript |
 | [mate_computacional_2026](https://github.com/anthonyPeru/mate_computacional_2026) | Trabajos de Matemática Computacional |
 
-### 📊 Estadísticas
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=anthonyPeru&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anthonyPeru&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
 ---
 
 <p align="center">⭐ ¡Gracias por pasar por mi perfil! ⭐</p>
