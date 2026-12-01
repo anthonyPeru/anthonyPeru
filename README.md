@@ -39,4 +39,4 @@
 
 ---
 
-<p align="center">⭐ ¡Gracias por pasar por mi perfil! ⭐</p>
+<p align="center">⭐ ¡Gracias por pasar por mi perfil! Vuelve pronto 🚀 ⭐</p>
